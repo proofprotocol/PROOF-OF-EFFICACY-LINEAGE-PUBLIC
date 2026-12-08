@@ -1,10 +1,6 @@
-# Patent Schedule (Proof Protocol License 1.0 Part P)
+# Patent Notice
 
-Covered Work: Proof of Efficacy Lineage Record (public edition), version 1.0.0
-Schedule version: 1, published 2026-10-20
+Specification: Proof of Efficacy Lineage Record (public edition), version 1.0.0
 
-No claims are listed. Every claim of every patent and patent application the Licensor holds that bears on this Covered Work is Reserved (P.1).
+This specification is licensed under CC BY 4.0, which grants no patent rights (Section 2(b)(2) of that license). No patent license is granted for this specification, by implication, estoppel or otherwise. Every claim of every patent and patent application held by Craig Thomas Ellrod that bears on this specification is reserved.
 
-| Patent / application | Claim(s) | Subject | Status | Listed against |
-|---|---|---|---|---|
-| (none listed) | | | Reserved by default | |

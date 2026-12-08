@@ -9,7 +9,7 @@ Any use, citation, or incorporation of this record, in whole or in part, MUST at
 
 ## License
 
-Licensed under the Proof Protocol License 1.0 (LICENSE.md); text Apache License 2.0 under Part A (LICENSE-APACHE-2.0.md).
+Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). See LICENSE.md. CC BY 4.0 grants no patent or trademark rights; see PATENT-SCHEDULE.md and TRADEMARKS.md.
 
 ## Patents
 

@@ -16,3 +16,7 @@ The events, files, and decisions recorded here are Craig Thomas Ellrod's. Claude
 Method: self-estimated, drafted by the AI from its record of what it proposed and what the author directed, for the author to confirm or correct. MAY be re-measured with a tool such as ProofJack.com.
 
 Machine-readable form: [ai_disclosure.json](ai_disclosure.json).
+
+## 2026-12-07: License
+
+The license references in this repository were edited with AI assistance (Claude, Anthropic) at the direction of Craig Thomas Ellrod, who reviewed them. LICENSE.md is the unmodified CC BY 4.0 legal code.

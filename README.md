@@ -37,4 +37,4 @@ Run the same attack against a target with the control present and with it absent
 
 ## License
 
-Proof Protocol License 1.0 (LICENSE.md); text Apache License 2.0 under Part A. See NOTICE.md for attribution.
+CC BY 4.0 (LICENSE.md). See NOTICE.md for attribution.

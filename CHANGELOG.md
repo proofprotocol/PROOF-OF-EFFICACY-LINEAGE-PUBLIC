@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-07
+- Licensed under CC BY 4.0. LICENSE.md is the standard Creative Commons legal code, unmodified.
+
 ## 1.1.0 (2026-10-20)
 - Spyderbat named with its consent (formerly Vendor C).
 - YouTube evidence: public World Hacker Games videos of 2023-05-03, 2023-06-01, 2023-06-30, 2023-08-17 and 2023-08-24 with their YouTube dates and Internet Archive copies; RFC 3161 timestamped captures LINEAGE02 and LINEAGE04, including the 2023-06-01 dates of five videos whose public dates were later reset.
